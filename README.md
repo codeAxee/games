@@ -4,6 +4,7 @@ Public landing pages for codeAxee's games and apps. Live at **https://codeaxee.g
 
 | Game | Platform | Source (private) |
 |---|---|---|
+| [Hollowtongue](https://codeaxee.github.io/games/hollowtongue/) | Android | `codeAxee/hollowtongue` |
 | [Survivor Arena](https://codeaxee.github.io/games/survivor-arena/) | Android | `codeAxee/survivor-arena` |
 | [Neon Heist](https://codeaxee.github.io/games/neon-heist/) | Android | `codeAxee/neon-heist` |
 | [Block Bloom](https://codeaxee.github.io/games/block-bloom/) | Android | `codeAxee/block-bloom` |
