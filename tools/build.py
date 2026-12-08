@@ -361,3 +361,8 @@ if __name__ == "__main__":
     write("index.html", index())
     for a in APPS + MORE:
         write(f"{a['slug']}/index.html", page(a))
+    today = __import__("datetime").date.today().isoformat()
+    urls = [SITE] + [f"{SITE}{a['slug']}/" for a in APPS + MORE]
+    body = "".join(f"  <url><loc>{u}</loc><lastmod>{today}</lastmod></url>\n" for u in urls)
+    write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n'
+          '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + body + "</urlset>\n")
