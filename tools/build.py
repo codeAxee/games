@@ -71,10 +71,10 @@ APPS = [
     ),
     dict(
         slug="antapexai", kind="app", name="AntapexAI", full="AntapexAI",
-        tagline="Private AI chat that runs entirely on your phone.",
+        tagline="Private AI on your phone and laptop: chat, images, documents and videos.",
         short="A real language model running on your device. No servers, no accounts, and it works offline after a one-time setup.",
-        lead="Chat, ask about your documents and talk by voice, all processed locally. There is no cloud to trust, because there is no cloud.",
-        status="review", package="com.antapexai.app", genre="Productivity · AI", price="Free · no ads",
+        lead="Chat, create images, make PDF, Word and Excel files and talk by voice, all processed locally. Add the free Windows app and your laptop can even make narrated videos. There is no cloud to trust, because there is no cloud.",
+        status="live", package="com.antapexai.app", genre="Productivity · AI", price="Free · no ads",
         privacy="https://codeaxee.github.io/antapex/",
         site="https://codeaxee.github.io/antapexai/",
         accent="#7b6cff", accent2="#b9a8ff", bg="#0d0b1a",
@@ -87,6 +87,9 @@ APPS = [
             ("📄", "Ask your documents", "Attach a PDF, Word or text file and ask questions about it."),
             ("🎙️", "Voice in and out", "Speak your question and have the answer read aloud."),
             ("🛡️", "Lock & profiles", "PIN or fingerprint lock, personas, multiple profiles and backups."),
+            ("🖼️", "Images on your phone", "Describe a picture and create it on the device, no internet needed."),
+            ("📑", "Make documents", "Ask for a PDF, Word, Excel or PowerPoint file and it saves a real file you can share."),
+            ("🎬", "Studio with your laptop", "AntapexAI Desktop writes scripts and makes narrated videos on a schedule; your phone is the remote."),
         ],
     ),
     dict(
